@@ -27,4 +27,9 @@ to phle hume add krna pdega fir commit krna pdega
 add krne liye = git add . (isse sari files ek hi baar mai addd ho jayengi)
 agar hume particular koi ek folder add krna h to git add <-file name->
 
+commit ke liye = git commit -m "some messege"
+-m(means humne jo bhi kuch add kiya h vo kya h usko short mai some messg mai likh do)
 
+
+sab kuch hone ke baad push kar dete h github pe dalne ke liye 
+git push origin main 
