@@ -33,3 +33,18 @@ commit ke liye = git commit -m "some messege"
 
 sab kuch hone ke baad push kar dete h github pe dalne ke liye 
 git push origin main 
+
+mkdir <-file name->se naya folder bana lenge 
+cd.. or cd <- filename -> se us folder ko khol lenge 
+
+init command
+git init 
+agar hume apne code ko sath mai github pe naya remote repo banan chahte h 
+
+git remote add origin <-link-> se yaha ke folder remote se connect ho jayega
+
+git remote -v = check krne ke liye remote ko verify krne ke liye 
+git branch = branch ko check krne ke liye 
+git branch -M main = main branch mai convert krne ke liye 
+
+git push -u origin main agar likh dete h particular ek folder ke liye to bar baar likhne ki jroorat ni pdegi ek baar simple (git push) likh ke  kaam chal jayega
