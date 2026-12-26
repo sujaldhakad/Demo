@@ -62,5 +62,6 @@ uske baad branch pe navigate krna ke liye
 git checkout <-branch name->
 
 us branch ko delete krne ke liye 
+delete bhi tabhi hogi jb hum ussi branch pe nahi ho
 git branch -d
 
