@@ -44,7 +44,23 @@ agar hume apne code ko sath mai github pe naya remote repo banan chahte h
 git remote add origin <-link-> se yaha ke folder remote se connect ho jayega
 
 git remote -v = check krne ke liye remote ko verify krne ke liye 
+
+
+git push -u origin main agar likh dete h particular ek folder ke liye to bar baar likhne ki jroorat ni pdegi ek baar simple (git push) likh ke  kaam chal jayega
+
+
+
+agar hume branch par navigate karna h to uske liye phle humhe new branch banani pdegi uske baad hi hum navigate kr sakte h 
+
 git branch = branch ko check krne ke liye 
 git branch -M main = main branch mai convert krne ke liye 
 
-git push -u origin main agar likh dete h particular ek folder ke liye to bar baar likhne ki jroorat ni pdegi ek baar simple (git push) likh ke  kaam chal jayega
+nayi branch banane ke liye hum use krenge
+git checkout -b <-new branch name->
+
+uske baad branch pe navigate krna ke liye 
+git checkout <-branch name->
+
+us branch ko delete krne ke liye 
+git branch -d
+
