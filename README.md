@@ -68,5 +68,32 @@ git branch -d
 
 agar hum new branch banate h or branch ke andr hi kaam krte h to jb bhi hum branch hata denge to branch ke sath sath jo bhi humne branch ke andr work kiya hoga vo bhi remove ho jata hai
 
+git diff <-branch name->
+ye hume dono branch ke beech mai difference batayega
+
+main se merge krne ke liye hum do tareeke karte h 
+1. git merge <-branch name->
+2. create a pullrequest (PR)
+
+pull request hmare code ko merge to krta h lekin merge krne se phle code ke andr conflicts dekh leta h koi conflicts to nahi uske 
+git ke andr PR ko review krta h senior developer to git ke andr se compare and pull request krte h uske baad merge and pull ko confirm merge krte h tb jake main se merge hoti h 
+
+uske baad merge hone ke baad vahi code ko apne vs code mai code laane ke liye hum use krte h 
 
 
+git pull origin main 
+(remote ke changes vscode mai lane ke liye)
+(feature git ke sath apne vs code merge ko lane ke liye)
+
+
+UNDOING CHANGES
+
+git reset <-file name-> (staged changes)
+git reset
+
+
+git reset HEAD~1 (for one commit)
+
+
+git reset <-commit hash->
+git reset --hard <-commit hash->
