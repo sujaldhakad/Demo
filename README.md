@@ -65,3 +65,8 @@ us branch ko delete krne ke liye
 delete bhi tabhi hogi jb hum ussi branch pe nahi ho
 git branch -d
 
+
+agar hum new branch banate h or branch ke andr hi kaam krte h to jb bhi hum branch hata denge to branch ke sath sath jo bhi humne branch ke andr work kiya hoga vo bhi remove ho jata hai
+
+
+
