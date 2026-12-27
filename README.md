@@ -79,7 +79,7 @@ pull request hmare code ko merge to krta h lekin merge krne se phle code ke andr
 git ke andr PR ko review krta h senior developer to git ke andr se compare and pull request krte h uske baad merge and pull ko confirm merge krte h tb jake main se merge hoti h 
 
 uske baad merge hone ke baad vahi code ko apne vs code mai code laane ke liye hum use krte h 
-<<<<<<< HEAD
+
 
 
 git pull origin main 
@@ -100,28 +100,11 @@ ek stage ya fir ek commit peeche jane ke liye
 
 git reset <-commit hash->
 git reset --hard <-commit hash->
+isse sara code hatt jayega previous
 
 
 git log se sare previous commit ajayenge
 kisi bhi commit ko copy krke us commit pe jane ke liye 
 git reset <-link-> use krenge
-=======
->>>>>>> 40093f49763fe05d7c27aab4ef238756976ccafe
+at the end q press krke bhar nikl jayenge 
 
-
-git pull origin main 
-(remote ke changes vscode mai lane ke liye)
-(feature git ke sath apne vs code merge ko lane ke liye)
-
-
-UNDOING CHANGES
-
-git reset <-file name-> (staged changes)
-git reset
-
-
-git reset HEAD~1 (for one commit)
-
-
-git reset <-commit hash->
-git reset --hard <-commit hash->
